@@ -13,7 +13,7 @@
   - Base URL configured via `app.user-service.base-url`
 
 ## Active Tech Stack
-- **Backend:** Java 25, Spring Boot 4.1.0, Maven
+- **Backend:** Java 27, Spring Boot 4.1.0, Maven
 - **Testing:** JUnit 5, MockRestServiceServer (mocking upstream HTTP calls)
 
 ## Core Operational Commands
